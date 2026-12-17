@@ -48,3 +48,8 @@ FER2013 Facial Expression Dataset.
 
 ## Team Project
 Facial Expression & Emoji Detector.
+## Trained Model
+
+The trained model file (`model.h5`) is available here:
+[Download model.h5](https://drive.google.com/file/d/1IvRvMkwtrkWjA7m5sUzf-6hM_TI-v9h9/view?usp=drive_link)
+Download the file and place it in the project folder before running the application.
